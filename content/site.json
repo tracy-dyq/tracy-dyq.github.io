@@ -193,6 +193,25 @@
       "showDetailCover": false
     },
     {
+      "id": "lcsa",
+      "title": "LCSA",
+      "category": "LCSA",
+      "subtitle": "",
+      "cover": "assets/LCSA-cover.jpg",
+      "alt": "LCSA video preview",
+      "summary": "",
+      "tags": [],
+      "sections": [],
+      "showDetailCover": false,
+      "detailMedia": {
+        "type": "video",
+        "provider": "file",
+        "src": "assets/LCSA_100mb.mp4",
+        "title": "LCSA project video",
+        "caption": ""
+      }
+    },
+    {
       "id": "big-data-bug",
       "title": "Big Data Bug",
       "category": "Big Data Bug",
@@ -389,6 +408,7 @@
   "contact": "For research conversations, creative collaborations and teaching enquiries.",
   "workCategories": [
     "VR-biosensing Research",
+    "LCSA",
     "Big Data Bug",
     "XR Tracking",
     "F-Loop",
