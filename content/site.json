@@ -82,22 +82,19 @@
       },
       "blocks": [
         {
-          "type": "issuu",
-          "title": "Architecture Portfolio",
-          "url": "https://issuu.com/tmacwind/docs/tracydu_portfolio",
-          "embedUrl": "https://e.issuu.com/embed.html?d=tracydu_portfolio&u=tmacwind"
+          "type": "heyzine",
+          "title": "Architecture Design",
+          "embedUrl": "https://heyzine.com/flip-book/f96cb8a876.html"
         },
         {
-          "type": "issuu",
+          "type": "heyzine",
+          "title": "Graphic Design",
+          "embedUrl": "https://heyzine.com/flip-book/cbb508deea.html"
+        },
+        {
+          "type": "heyzine",
           "title": "Sketchbook",
-          "url": "https://issuu.com/tmacwind/docs/yuqing_du_800859_sketch_book",
-          "embedUrl": "https://e.issuu.com/embed.html?d=yuqing_du_800859_sketch_book&u=tmacwind"
-        },
-        {
-          "type": "issuu",
-          "title": "Graphic Design Portfolio",
-          "url": "https://issuu.com/tmacwind/docs/compressed_tracydu-graphic_design-portfolio",
-          "embedUrl": "https://e.issuu.com/embed.html?d=compressed_tracydu-graphic_design-portfolio&u=tmacwind"
+          "embedUrl": "https://heyzine.com/flip-book/b96cd4b600.html"
         }
       ],
       "showDetailCover": false,
