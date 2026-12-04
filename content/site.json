@@ -194,13 +194,17 @@
     },
     {
       "id": "lcsa",
-      "title": "LCSA",
-      "category": "LCSA",
-      "subtitle": "",
+      "title": "Life Cycle Sustainability Assessment",
+      "category": "Immersive Interaction",
+      "subtitle": "Interactive VR environments and gesture features to support architectural visualisation and immersive experiences.",
       "cover": "assets/LCSA-cover.png",
       "alt": "LCSA interface showing building materials and a combined LCSA tracker",
       "summary": "",
-      "tags": [],
+      "tags": [
+        "Gesture",
+        "Meta Quest",
+        "Immersive Media"
+      ],
       "sections": [],
       "showDetailCover": false,
       "detailMedia": {
@@ -214,7 +218,7 @@
     {
       "id": "big-data-bug",
       "title": "Big Data Bug",
-      "category": "Big Data Bug",
+      "category": "AR Interactin",
       "cover": "assets/bigdatabug.jpg",
       "subtitle": "Visualising geo-located insect collection data",
       "alt": "Big Data Bug illustrative cover",
@@ -249,7 +253,7 @@
     {
       "id": "f-loop",
       "title": "Facades in the Loop (F-LOOP)",
-      "category": "F-Loop",
+      "category": "Academic Activities",
       "cover": "assets/Floop.png",
       "subtitle": "Causal Loop Diagram Workshop",
       "alt": "F-Loop illustrative cover",
