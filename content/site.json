@@ -59,7 +59,6 @@
     {
       "id": "parametric-design",
       "title": "Parametric design and AIGC creations",
-      "y": "Other Interests",
       "subtitle": "From rules to spatial possibilities",
       "cover": "assets/parametricAI.png",
       "alt": "Illustrative geometric lattice",
@@ -101,12 +100,12 @@
           "embedUrl": "https://e.issuu.com/embed.html?d=compressed_tracydu-graphic_design-portfolio&u=tmacwind"
         }
       ],
-      "showDetailCover": false
+      "showDetailCover": false,
+      "category": "Other Interests"
     },
     {
       "id": "teaching",
       "title": "Marathon",
-      "y": "Other Interests",
       "subtitle": "Running, biometrics and personal data",
       "cover": "assets/Marathon.png",
       "alt": "Illustrative diagram linking geometry and immersive exploration",
@@ -151,12 +150,12 @@
           "column": "right"
         }
       ],
-      "layout": "two-column"
+      "layout": "two-column",
+      "category": "Other Interests"
     },
     {
       "id": "xr-tracking",
       "title": "XR Tracking - CAPEX Funding",
-      "y": "XR + Biosensing",
       "cover": "assets/XR_Tracking.png",
       "subtitle": "Building Capacity for Advanced Behavior Tracking in Extended Reality (XR)",
       "alt": "XR Tracking illustrative cover",
@@ -190,7 +189,8 @@
           "caption": ""
         }
       ],
-      "showDetailCover": false
+      "showDetailCover": false,
+      "category": "XR + Biosensing"
     },
     {
       "id": "lcsa",
