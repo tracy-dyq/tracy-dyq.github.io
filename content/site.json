@@ -59,7 +59,7 @@
     {
       "id": "parametric-design",
       "title": "Parametric design and AIGC creations",
-      "category": "Other Interests",
+      "y": "Other Interests",
       "subtitle": "From rules to spatial possibilities",
       "cover": "assets/parametricAI.png",
       "alt": "Illustrative geometric lattice",
@@ -106,7 +106,7 @@
     {
       "id": "teaching",
       "title": "Marathon",
-      "category": "Other Interests",
+      "y": "Other Interests",
       "subtitle": "Running, biometrics and personal data",
       "cover": "assets/Marathon.png",
       "alt": "Illustrative diagram linking geometry and immersive exploration",
@@ -156,7 +156,7 @@
     {
       "id": "xr-tracking",
       "title": "XR Tracking - CAPEX Funding",
-      "category": "XR Tracking",
+      "y": "XR + Biosensing",
       "cover": "assets/XR_Tracking.png",
       "subtitle": "Building Capacity for Advanced Behavior Tracking in Extended Reality (XR)",
       "alt": "XR Tracking illustrative cover",
@@ -218,7 +218,7 @@
     {
       "id": "big-data-bug",
       "title": "Big Data Bug",
-      "category": "AR Interactin",
+      "category": "AR Interaction",
       "cover": "assets/bigdatabug.jpg",
       "subtitle": "Visualising geo-located insect collection data",
       "alt": "Big Data Bug illustrative cover",
@@ -412,10 +412,10 @@
   "contact": "For research conversations, creative collaborations and teaching enquiries.",
   "workCategories": [
     "VR-biosensing Research",
-    "LCSA",
-    "Big Data Bug",
-    "XR Tracking",
-    "F-Loop",
+    "Immersive Interaction",
+    "AR Interaction",
+    "XR + Biosensing",
+    "Academic Activities",
     "Other Interests"
   ]
 }
